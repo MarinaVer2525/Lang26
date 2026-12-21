@@ -1,0 +1,17 @@
+//Повторная генерация исключений
+public class pr011 {
+    public static void main(String [] args) {
+		try {
+			pr010.genException();
+		}
+		catch(ArrayIndexOutOfBoundsException) {
+			System.out.println("Перехват исключения, сгенерированного методом genException()");
+			System.out.println(exc.toString() + " " + exc.getMessage);
+			exc.printStackTrace();
+			System.out.println("Программа работает дальше");
+		}
+		catch(Throwable exc) {
+			exc.toString();
+		}
+    }
+}
